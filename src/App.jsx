@@ -1,3 +1,4 @@
+// Forçando atualização de cache do linter
 import './index.css';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';

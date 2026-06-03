@@ -1,3 +1,4 @@
+// Forçando atualização de cache do linter
 import { useEffect, useRef } from 'react';
 import './Fundador.css';
 
