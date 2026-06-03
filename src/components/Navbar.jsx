@@ -13,9 +13,9 @@ export default function Navbar() {
 
   const links = [
     { href: '#sobre', label: 'Sobre' },
-    { href: '#objetivos', label: 'Objetivos' },
-    { href: '#funcionalidades', label: 'Funcionalidades' },
-    { href: '#impacto', label: 'Impacto' },
+    { href: '#fundador', label: 'Fundador' },
+    { href: '#objetivos', label: 'Missão' },
+    { href: '#impacto', label: 'Presença' },
     { href: '#contato', label: 'Contato' },
   ];
 
@@ -26,9 +26,9 @@ export default function Navbar() {
         <span>Irmãs Servas</span>
       </a>
       <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
-        <span className={menuOpen ? 'open' : ''} />
-        <span className={menuOpen ? 'open' : ''} />
-        <span className={menuOpen ? 'open' : ''} />
+        <span />
+        <span />
+        <span />
       </button>
       <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
         {links.map(l => (

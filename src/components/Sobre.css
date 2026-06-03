@@ -35,6 +35,7 @@
   font-style: italic;
 }
 
+/* Grid de cards */
 .sobre-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -75,6 +76,66 @@
   font-size: 0.95rem;
 }
 
+/* Timeline */
+.sobre-timeline {
+  display: flex;
+  gap: 0;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.sobre-timeline::before {
+  content: '';
+  position: absolute;
+  top: 38px;
+  left: calc(33.33% / 2);
+  right: calc(33.33% / 2);
+  height: 1px;
+  background: linear-gradient(to right, var(--gold), var(--forest-light), var(--gold));
+}
+
+.timeline-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.timeline-year {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gold-dark);
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 3px solid var(--warm-white);
+  box-shadow: 0 0 0 2px var(--gold);
+  flex-shrink: 0;
+}
+
+.timeline-text strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  color: var(--forest-dark);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.timeline-text p {
+  color: var(--text-light);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* Quote */
 .sobre-quote {
   text-align: center;
   padding: 40px;
@@ -94,4 +155,7 @@
 
 @media (max-width: 640px) {
   .sobre-grid { grid-template-columns: 1fr; }
+  .sobre-timeline { flex-direction: column; align-items: flex-start; gap: 32px; }
+  .sobre-timeline::before { display: none; }
+  .timeline-item { flex-direction: row; text-align: left; }
 }

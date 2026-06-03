@@ -1,39 +1,40 @@
-import './Hero.css';
+import "./Hero.css";
 
 export default function Hero() {
   return (
-    <section id="hero" className="hero">
-      <div className="hero-bg">
-        <div className="hero-overlay" />
-        <div className="hero-pattern" />
+    <section id="hero" className="hero-section">
+      {/* Container da imagem de fundo integrado corretamente */}
+      <div className="hero-bg-wrap">
+        <img src="/assets/ceia.jpeg" alt="" className="hero-bg-img" aria-hidden="true" />
+        <div className="hero-bg-overlay" />
       </div>
+
+      {/* Conteúdo centralizado e protegido por cima da imagem */}
       <div className="hero-content">
-        <span className="hero-pretitle">Projeto de Comunicação Digital</span>
+        <span className="section-tag-hero">Congregação Religiosa</span>
         <h1 className="hero-title">
-          Congregação das Irmãs<br />
-          <em>Servas de Nossa Senhora</em><br />
+          Irmãs Servas de<br />
+          <span className="hero-title-italic">Nossa Senhora</span><br />
           da Anunciação
         </h1>
-        <p className="hero-desc">
-          Uma presença digital construída para ampliar o alcance, a missão<br />
-          e a conexão da congregação com o mundo.
+        <div className="divider center" />
+        <p className="hero-quote">
+          "Eis aqui a Serva do Senhor,<br />
+          faça-se em mim segundo a Vossa Palavra."
         </p>
-        <div className="hero-actions">
-          <a href="#sobre" className="btn-primary">Conheça o Projeto</a>
-          <a href="#contato" className="btn-outline">Entre em Contato</a>
-        </div>
-        <div className="hero-scroll">
-          <span />
-          <p>Rolar para explorar</p>
+        <span className="hero-reference">LUCAS 1,38</span>
+
+        <div className="hero-buttons">
+          <a href="#sobre" className="btn-primary">Conheça Nossa Missão</a>
+          <a href="#contato" className="btn-secondary">Entre em Contato</a>
         </div>
       </div>
+      
+      {/* Selo flutuante ajustado */}
       <div className="hero-badge">
-        <div className="badge-inner">
-          <span className="badge-cross">✦</span>
-          <span>Missão</span>
-          <span>Fé</span>
-          <span>Serviço</span>
-        </div>
+        <span className="badge-star">✦</span>
+        <span className="badge-text">DESDE</span>
+        <span className="badge-year">1920</span>
       </div>
     </section>
   );

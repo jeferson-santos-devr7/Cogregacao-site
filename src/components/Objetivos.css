@@ -20,7 +20,7 @@
 }
 
 .obj-header {
-  margin-bottom: 60px;
+  margin-bottom: 52px;
 }
 
 .obj-header .section-tag { color: var(--gold-light); }
@@ -45,6 +45,60 @@
   line-height: 1.8;
 }
 
+/* Três votos */
+.obj-votos {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-bottom: 52px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(201,169,110,0.2);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.obj-voto {
+  flex: 1;
+  padding: 40px 32px;
+  text-align: center;
+  transition: background 0.3s;
+}
+
+.obj-voto:hover {
+  background: rgba(201,169,110,0.07);
+}
+
+.obj-voto-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.25em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.obj-voto h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.obj-voto p {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.obj-voto-sep {
+  color: rgba(201,169,110,0.3);
+  font-size: 1rem;
+  flex-shrink: 0;
+  padding: 0 4px;
+}
+
+/* Cards */
 .obj-cards {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -101,4 +155,6 @@
 
 @media (max-width: 640px) {
   .obj-cards { grid-template-columns: 1fr; }
+  .obj-votos { flex-direction: column; }
+  .obj-voto-sep { padding: 4px 0; }
 }

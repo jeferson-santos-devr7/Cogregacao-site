@@ -2,9 +2,8 @@ import './index.css';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Sobre from './components/Sobre';
+import Fundador from './components/Fundador';
 import Objetivos from './components/Objetivos';
-import Tecnologias from './components/Tecnologias';
-import Funcionalidades from './components/Funcionalidades';
 import Impacto from './components/Impacto';
 import Contato from './components/Contato';
 import Footer from './components/Footer';
@@ -15,9 +14,9 @@ export default function App() {
       <Navbar />
       <Hero />
       <Sobre />
+      <Fundador />
       <Objetivos />
-      <Tecnologias />
-      <Funcionalidades />
+      {/* Seções indesejadas removidas daqui com sucesso */}
       <Impacto />
       <Contato />
       <Footer />

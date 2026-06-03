@@ -1,0 +1,132 @@
+.fundador {
+  padding: var(--section-gap) 24px;
+  background: var(--warm-white);
+  position: relative;
+}
+
+.fundador-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.fundador-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* Coluna da Imagem */
+.fundador-img-col {
+  display: flex;
+  justify-content: center;
+}
+
+.fundador-img-wrapper {
+  position: relative;
+  max-width: 380px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(44, 95, 63, 0.12);
+}
+
+.fundador-img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.fundador-img-card {
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  background: var(--forest);
+  padding: 20px 28px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-left: 4px solid var(--gold);
+}
+
+.fundador-img-card h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold-light);
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.fundador-img-card p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Coluna de Texto */
+.fundador-text-col {
+  text-align: left;
+}
+
+.fundador-text-col h2 {
+  font-size: 2.8rem;
+  color: var(--forest-dark);
+  line-height: 1.15;
+  margin-top: 8px;
+}
+
+.fundador-text-col h2 em {
+  font-style: normal;
+  color: var(--gold-dark);
+}
+
+.fundador-biografia {
+  margin: 32px 0;
+}
+
+/* Define a cor escura elegante do projeto para o texto */
+.fundador-biografia p {
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.fundador-frase {
+  border-top: 1px solid rgba(201, 169, 110, 0.3);
+  padding-top: 24px;
+}
+
+.fundador-frase blockquote {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--text-mid);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.fundador-frase cite {
+  font-size: 0.85rem;
+  color: var(--gold-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 900px) {
+  .fundador-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    text-align: center;
+  }
+  .fundador-text-col {
+    text-align: center;
+  }
+  .fundador-img-card {
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    width: max-content;
+  }
+}
