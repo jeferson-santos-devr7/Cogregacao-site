@@ -25,3 +25,17 @@ O projeto foi construído utilizando práticas modernas de desenvolvimento web p
 * **Alcance Global (Impacto)**: Painel estatístico com animações que demonstram a presença da congregação no Brasil, Hungria e Moçambique.
 * **Formulário de Contato Dinâmico**: Canal direto estruturado para visitantes, voluntários e vocacionados, com validação de campos em tempo real.
 * **Responsividade Completa**: Adaptado perfeitamente para visualização em celulares, tablets e computadores.
+
+Este projeto foi desenvolvido de forma colaborativa por:
+
+Jeferson Santos
+
+Willian Marques de Lima
+
+Luiz Daniel Martins de Sousa
+
+Daniel Clovis
+
+Isaac Correa Carvalho
+
+Desenvolvido com carinho e propósito para a Congregação.
